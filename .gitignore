@@ -1,0 +1,26 @@
+# ── Relatórios gerados automaticamente ──────────────────────────────────────
+relatorios/
+
+# ── Logs diários ─────────────────────────────────────────────────────────────
+logs/
+
+# ── Cache de traduções ────────────────────────────────────────────────────────
+# Contém texto traduzido acumulado — pode ser grande e é regenerado automaticamente
+.cache/
+
+# ── Arquivos de sistema Windows ───────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ── Arquivos temporários do PowerShell / editores ─────────────────────────────
+*.tmp
+*.bak
+*.orig
+~$*
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+.vscode/
+
+# ── JetBrains (Rider, etc.) ───────────────────────────────────────────────────
+.idea/
