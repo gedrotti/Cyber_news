@@ -35,8 +35,8 @@ Nenhuma dependência externa — sem pip, npm ou Docker.
 ### 1. Clone ou baixe o repositório
 
 ```powershell
-git clone https://github.com/seu-usuario/cyber-news-daily.git
-cd cyber-news-daily
+git clone https://github.com/gedrotti/Cyber_news.git
+cd Cyber_news
 ```
 
 ### 2. Personalize a análise de impacto (opcional)
